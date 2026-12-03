@@ -2,6 +2,8 @@
 
 How long each member of the Montana Legislature has served, counting both chambers, as of the 2027 session (the 70th Legislature). 150 members: 100 in the House, 50 in the Senate.
 
+Generated 2 December 2026.
+
 ## Files
 
 | File | Contents |
@@ -10,9 +12,9 @@ How long each member of the Montana Legislature has served, counting both chambe
 | `years-of-service-2027.pdf` | The same list, with every member's stints listed under their name |
 | `years-of-service-2027.json` | The same list with every member's stints, each with its source link, plus session totals |
 
-Members are listed longest-serving first. Generated 2 December 2026.
+Members are listed longest-serving first.
 
-## How years are counted
+## How it's counted
 
 Whole years, from the January a stint in a chamber began to the January it ended. A stint still running is counted to January 2027, so the 2027 session itself adds nothing.
 
@@ -34,5 +36,9 @@ Every stint in the JSON file has a `source_url`.
 - 74 members show no service before their current run. Their names were checked against the archived rosters back to the 2003 session; service that ended before then would not appear.
 - Counting is by session, not by day. A member appointed late in a two-year period can be credited with more time than they sat.
 - The figures are as of the 2027 session and do not update on their own.
+
+Shared terms are defined in [METHODS.md](../METHODS.md).
+
+## Corrections
 
 Corrections are welcome: open an issue with a source.

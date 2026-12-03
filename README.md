@@ -8,6 +8,10 @@ Public data about Montana government, published as a public service. Everything 
 | --- | --- |
 | [years-of-service](years-of-service/) | How long each member of the Montana Legislature has served, across both chambers |
 
+Each dataset comes as CSV, JSON and PDF, with a README that says what it is, how it is counted, where it comes from and what its limits are. Terms used across datasets are defined in [METHODS.md](METHODS.md). Additions and corrections are listed in [CHANGELOG.md](CHANGELOG.md).
+
+Corrections are welcome: open an issue with a source.
+
 ## Licence
 
 The data and documents in this repository are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). You may copy, share and adapt them for any purpose, as long as you give credit. Suggested credit: "Montana Common Sense, github.com/gleman17/montana-common-sense".
