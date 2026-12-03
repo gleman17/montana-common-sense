@@ -7,6 +7,7 @@ Public data about Montana government, published as a public service. Everything 
 | Folder | What it is |
 | --- | --- |
 | [years-of-service](years-of-service/) | How long each member of the Montana Legislature has served, across both chambers |
+| [party-line-votes](party-line-votes/) | How often each member of the 2025 Legislature voted with their own party when the two parties' majorities disagreed |
 
 Each dataset comes as CSV, JSON and PDF, with a README that says what it is, how it is counted, where it comes from and what its limits are. Terms used across datasets are defined in [METHODS.md](METHODS.md). Additions and corrections are listed in [CHANGELOG.md](CHANGELOG.md).
 
