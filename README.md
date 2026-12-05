@@ -12,7 +12,7 @@ Public data about Montana government, published as a public service. Everything 
 
 Each dataset comes as CSV, JSON and PDF, with a README that says what it is, how it is counted, where it comes from and what its limits are. Terms used across datasets are defined in [METHODS.md](METHODS.md). Additions and corrections are listed in [CHANGELOG.md](CHANGELOG.md).
 
-Corrections are welcome: open an issue with a source.
+Corrections are welcome: open an issue with a source.  PRs welcome too if you want to add to it, but realize that I've got a day job so it may take me some time to process your PR.
 
 ## Licence
 
