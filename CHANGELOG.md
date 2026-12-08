@@ -2,6 +2,7 @@
 
 One line per dataset added or corrected, newest first.
 
+- 2026-12-07: Extended precinct-results back to 2010: eight more elections (2010 to 2016), 487,429 rows in all. The file is now `precinct-results-2010-2026.csv`; the 2018 to 2026 rows are unchanged. The README now lists recounts and notes which elections come from the results site.
 - 2026-12-05: Added precinct-results for the 2018 to 2026 primary and general elections.
 - 2026-12-02: Added bill-party-splits for the 2025 session.
 - 2026-12-02: Added party-line-votes for the 2025 session.
