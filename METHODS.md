@@ -5,7 +5,7 @@ Definitions shared by every dataset in this repository. Each dataset's own READM
 ## Repository layout
 
 - One top-level folder per dataset, named in lower case with hyphens.
-- Files are named `{dataset}-{session}-{part}.{ext}`, for example `party-line-votes-2025-members.csv`. A dataset with a single table leaves the part out. Election datasets use the election year or span of years in place of the session, for example `precinct-results-2018-2026.csv`.
+- Files are named `{dataset}-{session}-{part}.{ext}`, for example `party-line-votes-2025-members.csv`. A dataset with a single table leaves the part out. Election datasets use the election year or span of years in place of the session, for example `precinct-results-2010-2026.csv`.
 - Each dataset ships as CSV, JSON and PDF. A dataset too large for that to be useful ships as CSV only and says so in its README. CSV column headings are plain words. JSON keys are lower case with underscores, and a row carries a `source_url` wherever it has one.
 - Each dataset folder has a README with the same sections in the same order: what it is, Files, How it's counted, Sources, Limits, Corrections.
 
