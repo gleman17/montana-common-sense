@@ -8,6 +8,7 @@ Public data about Montana government, published as a public service. Everything 
 | --- | --- |
 | [years-of-service](years-of-service/) | How long each member of the Montana Legislature has served, across both chambers |
 | [party-line-votes](party-line-votes/) | How often each member of the 2025 Legislature voted with their own party when the two parties' majorities disagreed |
+| [vote-reversals](vote-reversals/) | How often each member of the 2025 Legislature voted one way on a measure's second reading and the other way on its third reading |
 | [bill-party-splits](bill-party-splits/) | The final vote in each chamber on 29 selected 2025 bills, by party, and whether each became law |
 | [precinct-results](precinct-results/) | Votes for every candidate and ballot question in every Montana precinct, primary and general elections, 2010 to 2026 |
 
