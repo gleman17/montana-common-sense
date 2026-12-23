@@ -4,7 +4,7 @@ How often each member of the 2025 Montana Legislature voted one way on a measure
 
 **A reversal count does not say why a vote changed.** A member may have learned something between the two votes, heard from constituents, voted yes on second reading to keep a bill alive for amendment or debate, been asked by their caucus, or pressed the wrong button. Nothing in these files tells those apart.
 
-Generated 22 December 2026.
+Generated 23 December 2026.
 
 ## Files
 

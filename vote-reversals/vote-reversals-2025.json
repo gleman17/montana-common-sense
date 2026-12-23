@@ -2,7 +2,7 @@
     "title": "Vote reversals - Montana Legislature",
     "dataset": "vote-reversals",
     "session": "2025",
-    "generated_at": "2026-12-22",
+    "generated_at": "2026-12-23",
     "definitions": {
         "reversal": "A reversal is a member voting yes or no on a measure's second reading and the opposite on the third reading that follows it in the same chamber. Only yes and no votes count: a member who was absent, excused or abstained on either vote has no pair for that measure. A yes or no recorded while the member was excused is not counted either.",
         "pairing": "Each third reading is paired with the most recent second reading of the same measure in the same chamber. Votes on the other chamber's amendments, the Governor's amendments and conference committee reports go through second and third reading too and are paired the same way. Committee votes, floor amendments and procedural motions are never paired.",
