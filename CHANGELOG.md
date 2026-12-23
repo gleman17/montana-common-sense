@@ -10,3 +10,4 @@ One line per dataset added or corrected, newest first.
 - 2026-12-02: Added METHODS.md and this changelog; put every dataset README into the same section order.
 - 2026-12-02: Added years-of-service for the 2027 session.
 - 2026-12-22: vote-reversals 2025 corrected. Yes and no votes the Legislature recorded while the member was excused are no longer counted (2,226 votes), and a third reading that was taken again is paired once, not twice (6 pairs). Totals go from 8,751 to 8,535 reversals and from 2,304 to 2,298 pairs.
+- 2026-12-23: Added lopsided-votes for the 2025 session.
