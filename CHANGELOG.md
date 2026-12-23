@@ -11,3 +11,4 @@ One line per dataset added or corrected, newest first.
 - 2026-12-02: Added years-of-service for the 2027 session.
 - 2026-12-22: vote-reversals 2025 corrected. Yes and no votes the Legislature recorded while the member was excused are no longer counted (2,226 votes), and a third reading that was taken again is paired once, not twice (6 pairs). Totals go from 8,751 to 8,535 reversals and from 2,304 to 2,298 pairs.
 - 2026-12-23: Added lopsided-votes for the 2025 session.
+- 2026-12-23: lopsided-votes: the votes files gained "Reading" and "Vote on" columns (second or third reading; bill, returned amendments or conference report), and the README now gives the final-vote counts by losing-side size (418 lopsided final votes, 326 with one or two on the losing side). No count changed.

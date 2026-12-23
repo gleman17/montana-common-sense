@@ -2,6 +2,8 @@
 
 Floor votes of the 2025 Montana Legislature where only one, two or three members were on the losing side, and who those members were. 154 members, 917 such votes, 1,639 losing-side votes cast on them.
 
+The 917 counts every kind of floor vote. 418 of them are final votes (third readings and their later equivalents), and 326 of those had only one or two members on the losing side. The tables below give each of these by chamber.
+
 **Being on the losing side of a lopsided vote does not say why.** A member may hold a view few colleagues share, represent a district with a particular interest, object to one provision, be making a point, or have pressed the wrong button. Nothing in these files tells those apart, and a high or low count is not a measure of judgement, independence or effectiveness.
 
 Generated 23 December 2026.
@@ -11,7 +13,7 @@ Generated 23 December 2026.
 | File | Contents |
 | --- | --- |
 | `lopsided-votes-2025-members.csv` | One row per member: party, chamber, district, times alone on the losing side, one of two, one of three, total, rank in chamber; then the same count over final votes only, split by how the member voted on the second reading; notes |
-| `lopsided-votes-2025-votes.csv` | One row per lopsided vote: chamber, bill, title, date, motion, inferred label, whether it is a final vote, tally, losing side, who was on it, the paired second reading's date and tally, source link |
+| `lopsided-votes-2025-votes.csv` | One row per lopsided vote: chamber, bill, title, date, motion, inferred label, reading and what the vote was on, whether it is a final vote, tally, losing side, who was on it, the paired second reading's date and tally, source link |
 | `lopsided-votes-2025-losing-side-votes.csv` | One row per member per lopsided vote they were on the losing side of, with the path for final votes |
 | `lopsided-votes-2025.json` | All three tables plus chamber totals and the totals by party |
 | `lopsided-votes-2025.pdf` | Chamber totals, then members by chamber, most often on the losing side first |
@@ -26,10 +28,10 @@ All floor votes:
 
 Final votes only, with the losing-side votes on them split by path:
 
-| Chamber | Final votes | Lopsided | Switched | Held, small losing side | Held, larger losing side | No pair |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| House | 1,185 | 193 | 142 | 132 | 52 | 2 |
-| Senate | 1,113 | 225 | 148 | 153 | 112 | 8 |
+| Chamber | Final votes | Lopsided | One on the losing side | Two | Three | Switched | Held, small losing side | Held, larger losing side | No pair |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| House | 1,185 | 193 | 94 | 63 | 36 | 142 | 132 | 52 | 2 |
+| Senate | 1,113 | 225 | 85 | 84 | 56 | 148 | 153 | 112 | 8 |
 
 Losing-side votes on lopsided votes, by the member's party:
 
@@ -48,7 +50,7 @@ Losing-side votes on lopsided votes, by the member's party:
 
 **Lopsided vote.** A floor vote whose losing side has one, two or three members.
 
-**Every floor vote counts in the first set of columns.** Second readings, third readings, votes on returned amendments and conference reports, floor amendments and other motions are all floor votes. The "Label" column gives the inferred kind of each vote, so they can be filtered. The label follows [METHODS.md](../METHODS.md): a chamber's first passage vote on a bill is labelled second reading, the next third reading, and later ones "passage vote".
+**Every floor vote counts in the first set of columns.** Second readings, third readings, votes on returned amendments and conference reports, floor amendments and other motions are all floor votes. The "Label" column gives the inferred kind of each vote, so they can be filtered. For a vote that is part of a second and third reading pair, the "Reading" column says which of the two it is and the "Vote on" column says what the chamber was voting on: the bill, returned amendments (the other chamber's or the Governor's changes) or a conference committee report. Both are blank for other floor votes. The label follows [METHODS.md](../METHODS.md): a chamber's first passage vote on a bill is labelled second reading, the next third reading, and later ones "passage vote".
 
 **Votes recorded while excused.** The Legislature's roll calls mark some votes "yes, excused" or "no, excused": a yes or no entered for a member who was excused from the floor. The source roll-call data stores these as plain yes and no, and they are counted here as recorded. 6 of the 1,639 losing-side votes are of this kind; the losing-side-votes file marks each one in the "Recorded while excused" column. The Legislature's full list for the session is in `excused-votes-2025.json`. The [vote-reversals](../vote-reversals/) dataset leaves such votes out; this one does not, except when reading a member's second reading vote for the path (below).
 
