@@ -15,6 +15,7 @@ Generated 23 December 2026.
 | `lopsided-votes-2025-losing-side-votes.csv` | One row per member per lopsided vote they were on the losing side of, with the path for final votes |
 | `lopsided-votes-2025.json` | All three tables plus chamber totals and the totals by party |
 | `lopsided-votes-2025.pdf` | Chamber totals, then members by chamber, most often on the losing side first |
+| `excused-votes-2025.json` | The yes and no votes the Legislature recorded while the member was excused, by roll-call number (see Votes recorded while excused) |
 
 All floor votes:
 
@@ -49,7 +50,7 @@ Losing-side votes on lopsided votes, by the member's party:
 
 **Every floor vote counts in the first set of columns.** Second readings, third readings, votes on returned amendments and conference reports, floor amendments and other motions are all floor votes. The "Label" column gives the inferred kind of each vote, so they can be filtered. The label follows [METHODS.md](../METHODS.md): a chamber's first passage vote on a bill is labelled second reading, the next third reading, and later ones "passage vote".
 
-**Votes recorded while excused.** The Legislature's roll calls mark some votes "yes, excused" or "no, excused": a yes or no entered for a member who was excused from the floor. The source roll-call data stores these as plain yes and no, and they are counted here as recorded. 6 of the 1,639 losing-side votes are of this kind; the losing-side-votes file marks each one in the "Recorded while excused" column. The [vote-reversals](../vote-reversals/) dataset leaves such votes out; this one does not, except when reading a member's second reading vote for the path (below).
+**Votes recorded while excused.** The Legislature's roll calls mark some votes "yes, excused" or "no, excused": a yes or no entered for a member who was excused from the floor. The source roll-call data stores these as plain yes and no, and they are counted here as recorded. 6 of the 1,639 losing-side votes are of this kind; the losing-side-votes file marks each one in the "Recorded while excused" column. The Legislature's full list for the session is in `excused-votes-2025.json`. The [vote-reversals](../vote-reversals/) dataset leaves such votes out; this one does not, except when reading a member's second reading vote for the path (below).
 
 **Final votes.** The second set of columns counts only final floor votes: the third reading of each second and third reading pair, whether on the bill, on amendments returned by the other chamber or the Governor, or on a conference committee report. The pairs are the ones the [vote-reversals](../vote-reversals/) dataset uses, and its README describes the pairing rules. Second readings, floor amendments and other motions are left out, and a third reading that was taken again counts once. The "Final vote" column in the votes file says which votes these are. It is not the same as the "Label" column: a second reading on returned amendments is labelled "passage vote" but is not a final vote.
 

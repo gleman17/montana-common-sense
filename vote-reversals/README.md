@@ -15,6 +15,7 @@ Generated 23 December 2026.
 | `vote-reversals-2025-paired-votes.csv` | One row per pair of second and third reading votes, whether or not anyone reversed on it, with the number of members who did |
 | `vote-reversals-2025.json` | All three tables plus group totals, vote counts and the calibration check |
 | `vote-reversals-2025.pdf` | Group totals, then members by chamber, most reversals first |
+| `excused-votes-2025.json` | The yes and no votes the Legislature recorded while the member was excused, by roll-call number (see Votes recorded while excused) |
 
 Group totals:
 
