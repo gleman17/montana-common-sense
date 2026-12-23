@@ -1,6 +1,6 @@
 # Vote reversals — Montana Legislature, 2025 session
 
-How often each member of the 2025 Montana Legislature voted one way on a measure's second reading and the other way on its third reading. 154 members, 2,304 pairs of second and third reading votes, 8,751 reversals.
+How often each member of the 2025 Montana Legislature voted one way on a measure's second reading and the other way on its third reading. 154 members, 2,298 pairs of second and third reading votes, 8,535 reversals.
 
 **A reversal count does not say why a vote changed.** A member may have learned something between the two votes, heard from constituents, voted yes on second reading to keep a bill alive for amendment or debate, been asked by their caucus, or pressed the wrong button. Nothing in these files tells those apart.
 
@@ -20,12 +20,12 @@ Group totals:
 
 | Group | Members with paired votes | With at least one reversal | Total reversals | Median per member | Mean per member | Reversal rate |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| House Democrats | 42 | 42 | 2,528 | 58.5 | 60.2 | 5.2% |
-| House Republicans | 59 | 59 | 3,030 | 46 | 51.4 | 4.5% |
-| House, all members | 101 | 101 | 5,558 | 54 | 55.0 | 4.8% |
-| Senate Democrats | 18 | 18 | 1,315 | 63.5 | 73.1 | 6.7% |
-| Senate Republicans | 32 | 32 | 1,878 | 55.5 | 58.7 | 5.4% |
-| Senate, all members | 50 | 50 | 3,193 | 57 | 63.9 | 5.8% |
+| House Democrats | 42 | 42 | 2,456 | 55.5 | 58.5 | 5.1% |
+| House Republicans | 59 | 59 | 2,980 | 45 | 50.5 | 4.4% |
+| House, all members | 101 | 101 | 5,436 | 54 | 53.8 | 4.7% |
+| Senate Democrats | 18 | 18 | 1,288 | 62.5 | 71.6 | 6.7% |
+| Senate Republicans | 32 | 32 | 1,811 | 51.5 | 56.6 | 5.3% |
+| Senate, all members | 50 | 50 | 3,099 | 53.5 | 62.0 | 5.8% |
 
 A group's rate pools its members' paired votes; it is not the average of their individual rates.
 
@@ -33,23 +33,25 @@ A group's rate pools its members' paired votes; it is not the average of their i
 
 **Reversal.** A reversal is a member voting yes or no on a measure's second reading and the opposite on the third reading that follows it in the same chamber. Only yes and no votes count. A member who was absent, excused or abstained on either vote has no pair for that measure, so it can be neither a reversal nor a paired vote.
 
+**Votes recorded while excused.** The Legislature's roll calls mark some votes "yes, excused" or "no, excused": a yes or no entered for a member who was excused from the floor. The source roll-call data stores these as plain yes and no. They were identified from the Legislature's own roll calls (api.legmt.gov) and are treated like any other excused vote: 2,226 such votes on paired roll calls are left out, and the member has no pair for that measure. The list is in `excused-votes-2025.json`.
+
 **Paired votes.** A member's paired votes are the pairs on which they voted yes or no both times. The reversal rate is total reversals divided by paired votes.
 
 **Which votes are paired.** Each third reading is paired with the most recent second reading of the same measure in the same chamber. Some measures have more than one second reading in a chamber (a bill rereferred to a committee after second reading and amended there comes back to second reading); the earlier second reading is then not paired with anything. A third reading that failed, was reconsidered and was taken again is paired, both times, with the same second reading.
 
-**Later votes on the same bill are included.** When a bill comes back from the other chamber with amendments, from the Governor with amendments, or from a conference committee, the chamber votes on it at second and third reading again. Those votes are paired the same way. Of the 2,304 pairs, 2,027 are on the bill itself, 246 are on amendments returned by the other chamber or the Governor, and 31 are on conference committee reports. The "Vote on" column says which; it is inferred from the motion and the bill's chamber of origin, and cannot tell the other chamber's amendments from the Governor's.
+**Later votes on the same bill are included.** When a bill comes back from the other chamber with amendments, from the Governor with amendments, or from a conference committee, the chamber votes on it at second and third reading again. Those votes are paired the same way. Of the 2,298 pairs, 2,022 are on the bill itself, 245 are on amendments returned by the other chamber or the Governor, and 31 are on conference committee reports. The "Vote on" column says which; it is inferred from the motion and the bill's chamber of origin, and cannot tell the other chamber's amendments from the Governor's.
 
 **What is never paired.** Committee votes, floor amendments, cloture, reconsideration, indefinite postponement, rereferral and motions to take a bill from committee. Of the 5,564 floor votes in the session, 4,992 were passage votes (second or third readings), 292 were floor amendments and 280 were other motions.
 
 **Passed.** "Third reading passed" means the third reading vote in that chamber passed. It does not mean the bill became law.
 
-**Floor amendments between the two votes.** In Montana a bill is amended on the floor at second reading, before the second reading vote, and cannot be amended at third reading. So an amendment adopted on the floor between a second reading and the third reading paired with it is rare by construction: 0 of the 8,751 reversals followed one. 503 reversals were on a second reading whose motion was "as amended", meaning the bill had been amended on the floor just before that vote; both votes in such a pair were on the amended text.
+**Floor amendments between the two votes.** In Montana a bill is amended on the floor at second reading, before the second reading vote, and cannot be amended at third reading. So an amendment adopted on the floor between a second reading and the third reading paired with it is rare by construction: 0 of the 8,535 reversals followed one. 487 reversals were on a second reading whose motion was "as amended", meaning the bill had been amended on the floor just before that vote; both votes in such a pair were on the amended text.
 
 **Ranks.** Members are ranked by total reversals within their chamber and within their chamber and party, 1 being the most. Members with the same total share a rank. A member with no paired votes has no rank.
 
-**Readings are inferred from motion text and vote order.** The source roll-call data does not say whether a vote was on the floor or in committee, or which reading it was. Floor votes are told from committee votes by the number of members recorded (at least 90 in the House, 45 in the Senate). Within one bill in one chamber, floor passage votes ("Do Pass", "Do Concur", "Do Adopt" and their "As Amended" and "Do Not" forms) are put in order by date and roll-call number, and read as second reading, then third reading, with these exceptions, each of which sends the bill back to second reading: an "As Amended" motion; a floor amendment voted on a later day than the last second reading; a "Do Not" motion; a vote followed at once by a motion to indefinitely postpone; and a passage vote followed more closely by another of the same kind than it followed the last one (second reading, rereferral, second reading again, third reading). A failed third reading that was reconsidered is followed by another third reading. Five House third readings on 7 March 2025 carry the motion "Unknown" in the source and are treated as passage votes.
+**Readings are inferred from motion text and vote order.** The source roll-call data does not say whether a vote was on the floor or in committee, or which reading it was. Floor votes are told from committee votes by the number of members recorded (at least 90 in the House, 45 in the Senate). Within one bill in one chamber, floor passage votes ("Do Pass", "Do Concur", "Do Adopt" and their "As Amended" and "Do Not" forms) are put in order by date and roll-call number, and read as second reading, then third reading, with these exceptions, each of which sends the bill back to second reading: an "As Amended" motion; a floor amendment voted on a later day than the last second reading; a "Do Not" motion; a vote followed at once by a motion to indefinitely postpone; and a passage vote followed more closely by another of the same kind than it followed the last one (second reading, rereferral, second reading again, third reading). A failed third reading that was reconsidered is followed by another third reading; when a third reading is taken again, only the last one is paired, so each second reading is compared once (6 earlier third readings are left out this way). Five House third readings on 7 March 2025 carry the motion "Unknown" in the source and are treated as passage votes.
 
-**How the inference was checked.** The Legislature's own bill-status history (bills.legmt.gov) names the reading of each vote. For the 2025 session, the pairs produced by the rules above were compared with the pairs that history gives: every one of the history's pairs is reproduced. This dataset has 11 more pairs, where the roll call exists in the source data but the status history does not attach it to a second or third reading: SJ 25 (House, 2025-04-24 and 2025-04-25); HB 792 (House, 2025-03-05 and 2025-03-07); SB 288 (House, 2025-03-29 and 2025-03-31); SB 27 (House, 2025-03-26 and 2025-04-11); HB 84 (Senate, 2025-04-10 and 2025-04-11); HB 82 (Senate, 2025-02-14 and 2025-02-27); SB 174 (Senate, 2025-02-13 and 2025-02-14); SB 144 (Senate, 2025-02-03 and 2025-02-04); SB 449 (Senate, 2025-04-14 and 2025-04-15); SB 178 (Senate, 2025-02-13 and 2025-02-14); HB 64 (Senate, 2025-02-14 and 2025-02-15). They are counted here and carry a note.
+**How the inference was checked.** The Legislature's own bill-status history (bills.legmt.gov) names the reading of each vote. For the 2025 session, the pairs produced by the rules above were compared with the pairs that history gives: every one of the history's pairs is reproduced, apart from the earlier third readings that were taken again. This dataset has 11 more pairs, where the roll call exists in the source data but the status history does not attach it to a second or third reading: SJ 25 (House, 2025-04-24 and 2025-04-25); HB 792 (House, 2025-03-05 and 2025-03-07); SB 288 (House, 2025-03-29 and 2025-03-31); SB 27 (House, 2025-03-26 and 2025-04-11); HB 84 (Senate, 2025-04-10 and 2025-04-11); HB 82 (Senate, 2025-02-14 and 2025-02-27); SB 174 (Senate, 2025-02-13 and 2025-02-14); SB 144 (Senate, 2025-02-03 and 2025-02-04); SB 449 (Senate, 2025-04-14 and 2025-04-15); SB 178 (Senate, 2025-02-13 and 2025-02-14); HB 64 (Senate, 2025-02-14 and 2025-02-15). They are counted here and carry a note.
 
 **Check against published counts.** Three House members published their own counts from the official records. Those counts are reproduced exactly when ours are made the same way: only pairs the status history lists, votes on "Do Not" motions compared as recorded, and the plain meaning of "passed" (the third reading passed in the House). The counts in this dataset differ from the published ones by the pairs the status history omits and by the "Do Not" pairs described below.
 
